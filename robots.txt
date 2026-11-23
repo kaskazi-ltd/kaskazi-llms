@@ -1,0 +1,52 @@
+# robots.txt for https://kaskazi.ltd
+# Kaskazi Ltd, Kampala, Uganda
+# Version 02, 23 November 2026
+#
+# Every public page may be crawled. Nothing is blocked.
+# Pages that must stay out of search results carry a noindex tag in their own code.
+
+# 1. All crawlers not named below
+User-agent: *
+Allow: /
+
+# 2. Search engines
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
+User-agent: YandexBot
+User-agent: Baiduspider
+Allow: /
+
+# 3. AI search and answer engines (these fetch pages to answer a person's question)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Allow: /
+
+# 4. AI model crawlers (these read pages so the models know the business)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: CCBot
+Allow: /
+
+# 5. Link previews in WhatsApp, Facebook, LinkedIn and X
+User-agent: facebookexternalhit
+User-agent: LinkedInBot
+User-agent: Twitterbot
+Allow: /
+
+# 6. Sitemap for search engines
+Sitemap: https://kaskazi.ltd/sitemap.xml
+
+# 7. Plain-text guide for AI assistants: https://kaskazi.ltd/llms.txt
